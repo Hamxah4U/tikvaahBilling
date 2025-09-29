@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Apr 10, 2025 at 01:32 AM
+-- Generation Time: Sep 29, 2025 at 12:32 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -43,10 +43,7 @@ CREATE TABLE `customers_tbl` (
 --
 
 INSERT INTO `customers_tbl` (`id`, `Fullname`, `phone`, `email`, `password`, `address`, `created_by`, `created_at`) VALUES
-(35, 'Hamza Ibrahim Danasabe', '08037856962', '', '', 'hh', 'hamxah4u@gmail.com', '2025-04-02 17:04:03'),
-(36, 'Hamza Ibrahim Danasabe', '080378569629', 'hamxah4u@gmail.com', '', 'gg', 'hamxah4u@gmail.com', '2025-04-02 17:07:35'),
-(37, 'Hamza Ibrahim Danasabe', '080378569627', '', '$2y$10$.CHKb7AZK2rgQratoVA1/eNuLEtq.JvylX2Bq9t6jfZJRTAhUPg16', 'hgh', 'hamxah4u@gmail.com', '2025-04-02 17:15:24'),
-(38, 'Musa Sani', '080378569622', 'hamzaibrahim382@gmail.com', '$2y$10$CKTRRfpSmGj9KwNf70Tyi.rHZxKw4PU4PAso7Os2xzhje8NeAls9e', 'No10 Sheikh dahiru', 'hamxah4u@gmail.com', '2025-04-04 00:17:00');
+(39, 'ABBA DAN SARA', '08074867473', '', '$2y$10$4OUYUpcx7BnUP3WSZSX3/uvQcCyp.0PH.KHHb2Dzcst7tZKP9v3i6', 'UNGUWAN JAKI STREET', 'usmanabubakarelder128@gmail.com', '2025-08-01 17:31:32');
 
 -- --------------------------------------------------------
 
@@ -66,8 +63,16 @@ CREATE TABLE `department_tbl` (
 --
 
 INSERT INTO `department_tbl` (`deptID`, `Department`, `Status`, `registerby`) VALUES
-(7, 'Store_Demo_001', 'Active', 'muhammadushafa@gmail.com'),
-(31, 'Store_Demo_002', 'Active', 'hamxah4u@gmail.com');
+(7, 'Epson (Photocopy, Printing, Scanning) ', 'Active', 'muhammadushafa@gmail.com'),
+(32, 'Epson Printing', 'inActive', 'Epson Scanning'),
+(33, 'Epson Scanning', 'inActive', ''),
+(34, 'Kyocera Printer', 'Active', 'Kyocera Printing'),
+(35, 'Assignment', 'inActive', 'Heat Press'),
+(36, 'Online Services', 'Active', 'Assignment'),
+(37, 'Heat Press', 'Active', 'Online Services'),
+(38, 'Other Services (Design, Profit, Assignment)', 'Active', 'Others'),
+(39, 'Design', 'inActive', ''),
+(40, 'Software Installation', 'inActive', '');
 
 -- --------------------------------------------------------
 
@@ -90,8 +95,43 @@ CREATE TABLE `financecollect_tbl` (
 --
 
 INSERT INTO `financecollect_tbl` (`id`, `Collectorname`, `Amount`, `Reason`, `Givername`, `Dateissued`, `Timegive`) VALUES
-(19, 'musa', 88.00, 'nn', 'hamxah4u@gmail.com', '2025-04-02 17:23:50', '2025-04-02 17:23:50'),
-(20, 'Maryam', 888.00, 'kkk', 'hamxah4u@gmail.com', '2025-04-02 17:25:15', '2025-04-02 17:25:15');
+(26, 'Hamza &amp; Usman', 800.00, 'Food', 'usmanabubakarelder128@gmail.com', '2025-07-12 11:55:02', '2025-07-12 11:55:02'),
+(27, 'hamza', 200.00, 'petrol', 'usmanabubakarelder128@gmail.com', '2025-07-13 11:33:21', '2025-07-13 11:33:21'),
+(28, 'hamza', 500.00, 'maman aisha', 'usmanabubakarelder128@gmail.com', '2025-07-13 11:35:11', '2025-07-13 11:35:11'),
+(29, 'hamza', 4500.00, 'PLAIN PAPER A4 1 REEM', 'usmanabubakarelder128@gmail.com', '2025-07-13 12:42:08', '2025-07-13 12:42:08'),
+(30, 'ALL MEMBERS', 4200.00, 'WAGE', 'usmanabubakarelder128@gmail.com', '2025-07-13 12:48:25', '2025-07-13 12:48:25'),
+(31, 'hamza', 300.00, 'Bonce and Tea', 'usmanabubakarelder128@gmail.com', '2025-08-01 18:36:27', '2025-08-01 18:36:27'),
+(32, 'ALL MEMBERS', 2400.00, 'wages', 'usmanabubakarelder128@gmail.com', '2025-08-01 20:46:59', '2025-08-01 20:46:59'),
+(33, 'ALL MEMBERS', 3700.00, 'wages', 'usmanabubakarelder128@gmail.com', '2025-08-02 17:29:43', '2025-08-02 17:29:43'),
+(34, 'usman', 5500.00, 'sublimation ink purches', 'usmanabubakarelder128@gmail.com', '2025-08-03 19:53:38', '2025-08-03 19:53:38'),
+(35, 'halim &amp; usman', 600.00, 'food', 'usmanabubakarelder128@gmail.com', '2025-08-03 19:56:47', '2025-08-03 19:56:47'),
+(36, 'ALL MEMBERS', 3400.00, 'wages', 'usmanabubakarelder128@gmail.com', '2025-08-03 22:13:18', '2025-08-03 22:13:18'),
+(37, 'usman', 500.00, 'food', 'usmanabubakarelder128@gmail.com', '2025-08-05 18:55:27', '2025-08-05 18:55:27'),
+(38, 'hamza', 230.00, 'food', 'usmanabubakarelder128@gmail.com', '2025-08-05 18:55:58', '2025-08-05 18:55:58'),
+(39, 'usman', 1000.00, 'electric maintainance\r\n', 'usmanabubakarelder128@gmail.com', '2025-08-08 00:47:56', '2025-08-08 00:47:56'),
+(40, 'usman', 500.00, 'food and others\r\n', 'usmanabubakarelder128@gmail.com', '2025-08-12 09:39:18', '2025-08-12 09:39:18'),
+(41, 'usman', 400.00, 'food', 'usmanabubakarelder128@gmail.com', '2025-08-13 21:40:46', '2025-08-13 21:40:46'),
+(42, 'hamza', 8000.00, 'EPSON MAITAINANCE\r\n', 'usmanabubakarelder128@gmail.com', '2025-08-13 21:47:08', '2025-08-13 21:47:08'),
+(43, 'usman', 800.00, 'electricity', 'usmanabubakarelder128@gmail.com', '2025-08-14 13:14:12', '2025-08-14 13:14:12'),
+(44, 'usman', 4700.00, 'A4 PAPER', 'usmanabubakarelder128@gmail.com', '2025-09-07 13:33:56', '2025-09-07 13:33:56'),
+(45, 'usman', 1000.00, 'food', 'usmanabubakarelder128@gmail.com', '2025-09-07 20:09:54', '2025-09-07 20:09:54'),
+(46, 'usman', 150.00, 'HELPING', 'usmanabubakarelder128@gmail.com', '2025-09-14 23:22:32', '2025-09-14 23:22:32'),
+(47, 'hamza', 300.00, 'DATA SUB', 'usmanabubakarelder128@gmail.com', '2025-09-14 23:22:48', '2025-09-14 23:22:48'),
+(48, 'usman', 3000.00, 'sublimation paper', 'usmanabubakarelder128@gmail.com', '2025-09-20 10:54:23', '2025-09-20 10:54:23'),
+(49, 'usman', 2500.00, 'uknown', 'usmanabubakarelder128@gmail.com', '2025-09-20 10:54:54', '2025-09-20 10:54:54'),
+(50, 'usman', 2500.00, 'sublimation ink', 'usmanabubakarelder128@gmail.com', '2025-09-20 10:55:25', '2025-09-20 10:55:25'),
+(51, 'usman', 4500.00, 'a4 paper\r\n', 'usmanabubakarelder128@gmail.com', '2025-09-20 10:56:11', '2025-09-20 10:56:11'),
+(52, 'hamza', 500.00, 'INK REFILLING', 'usmanabubakarelder128@gmail.com', '2025-09-20 10:56:42', '2025-09-20 10:56:42'),
+(53, 'hamza', 400.00, 'PIN\r\n', 'usmanabubakarelder128@gmail.com', '2025-09-20 10:57:08', '2025-09-20 10:57:08'),
+(54, 'hamza', 3000.00, 'NEPA', 'usmanabubakarelder128@gmail.com', '2025-09-20 10:57:27', '2025-09-20 10:57:27'),
+(55, 'hamza', 200.00, 'MTN Data', 'hamxah4u@gmail.com', '2025-09-24 15:39:19', '2025-09-24 15:39:19'),
+(56, 'usman', 1000.00, 'Luanch', 'hamxah4u@gmail.com', '2025-09-24 20:03:34', '2025-09-24 20:03:34'),
+(57, 'hamza', 150.00, 'lunch ', 'hamxah4u@gmail.com', '2025-09-24 20:03:51', '2025-09-24 20:03:51'),
+(58, 'hamza', 200.00, 'paper', 'hamxah4u@gmail.com', '2025-09-24 20:10:31', '2025-09-24 20:10:31'),
+(59, 'hamza', 150.00, 'ss', 'hamxah4u@gmail.com', '2025-09-25 19:36:05', '2025-09-25 19:36:05'),
+(60, 'hamza', 4500.00, 'a4 paper', 'usmanabubakarelder128@gmail.com', '2025-09-26 19:15:49', '2025-09-26 19:15:49'),
+(61, 'aliyu', 200.00, 'food', 'usmanabubakarelder128@gmail.com', '2025-09-27 19:57:58', '2025-09-27 19:57:58'),
+(62, 'anas', 500.00, 'fuel', 'hamxah4u@gmail.com', '2025-09-29 10:13:52', '2025-09-29 10:13:52');
 
 -- --------------------------------------------------------
 
@@ -133,17 +173,275 @@ CREATE TABLE `supply_tbl` (
   `StockQuantity` int(11) GENERATED ALWAYS AS (`Quantity` * `UnitPack`) STORED
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+-- --------------------------------------------------------
+
 --
--- Dumping data for table `supply_tbl`
+-- Table structure for table `tikvaah_transaction`
 --
 
-INSERT INTO `supply_tbl` (`SupplyID`, `Department`, `ProductName`, `Quantity`, `Price`, `Pprice`, `UnitPack`, `ExpiryDate`, `SupplyDate`, `RecordedBy`, `Status`) VALUES
-(89, 7, 'product_1', 138, 2500.00, 2000.00, '', '2025-02-23', '2025-03-28 14:44:02', 'hamxah4u@gmail.com', 'Active'),
-(90, 7, 'product_2', 470, 6500.00, 5000.00, '', '2025-03-01', '2025-03-28 14:44:41', 'hamxah4u@gmail.com', 'Active'),
-(91, 31, 'Demo_one', 280, 1000.00, 750.00, '', '2025-03-21', '2025-03-28 14:48:39', 'hamxah4u@gmail.com', 'Active'),
-(92, 7, 'Beans', 222, 33.00, 22.00, '', '2027-01-01', '2025-04-02 19:59:02', 'hamxah4u@gmail.com', 'Active'),
-(93, 7, 'ANC', 0, 90.00, 77.00, '', '2025-03-31', '2025-04-02 19:59:52', 'hamxah4u@gmail.com', 'Active'),
-(94, 31, 'Inj', 333, 33.00, 22.00, '', '2025-06-02', '2025-04-02 20:01:09', 'hamxah4u@gmail.com', 'Active');
+CREATE TABLE `tikvaah_transaction` (
+  `id` int(11) NOT NULL,
+  `code` varchar(100) NOT NULL,
+  `customer_name` varchar(100) NOT NULL,
+  `service` varchar(100) NOT NULL,
+  `price` decimal(10,0) NOT NULL,
+  `qty` int(11) NOT NULL,
+  `amount` int(11) GENERATED ALWAYS AS (`price` * `qty`) STORED,
+  `tdate` date NOT NULL,
+  `ttime` time NOT NULL,
+  `tuser` varchar(100) NOT NULL,
+  `status` varchar(20) NOT NULL DEFAULT 'paid'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `tikvaah_transaction`
+--
+
+INSERT INTO `tikvaah_transaction` (`id`, `code`, `customer_name`, `service`, `price`, `qty`, `tdate`, `ttime`, `tuser`, `status`) VALUES
+(10, '250712307281507', 'work in customer', '34', 50, 3, '2025-07-12', '11:51:55', 'usmanabubakarelder128@gmail.com', 'paid'),
+(11, '250712651722185', 'work in customer', '34', 50, 10, '2025-07-12', '11:52:43', 'usmanabubakarelder128@gmail.com', 'paid'),
+(12, '250712269150514', 'work in customer', '34', 200, 1, '2025-07-12', '11:53:48', 'usmanabubakarelder128@gmail.com', 'paid'),
+(14, '250712390230260', 'Aliyu Pali', '36', 1000, 1, '2025-07-12', '14:25:26', 'hamxah4u@gmail.com', 'paid'),
+(15, '250712882332200', 'work in customer', '36', 1000, 1, '2025-07-12', '16:10:29', 'hamxah4u@gmail.com', 'paid'),
+(16, '250713139219020', 'work in customer', '34', 50, 6, '2025-07-13', '05:24:57', 'usmanabubakarelder128@gmail.com', 'paid'),
+(17, '250713764316760', 'work in customer', '34', 50, 1, '2025-07-13', '06:06:05', 'usmanabubakarelder128@gmail.com', 'paid'),
+(18, '250713870406710', 'work in customer', '34', 50, 4, '2025-07-13', '07:05:51', 'usmanabubakarelder128@gmail.com', 'paid'),
+(19, '250713342922949', 'work in customer', '34', 70, 33, '2025-07-13', '10:36:23', 'usmanabubakarelder128@gmail.com', 'paid'),
+(20, '250713895142368', 'work in customer', '34', 45, 220, '2025-07-13', '10:46:12', 'usmanabubakarelder128@gmail.com', 'paid'),
+(21, '250713876077591', 'work in customer', '36', 500, 1, '2025-07-13', '12:45:26', 'usmanabubakarelder128@gmail.com', 'paid'),
+(22, '250714929893071', 'work in customer', '34', 50, 1, '2025-07-14', '04:51:55', 'usmanabubakarelder128@gmail.com', 'paid'),
+(23, '250714962176905', 'work in customer', '34', 50, 5, '2025-07-14', '03:27:08', 'usmanabubakarelder128@gmail.com', 'paid'),
+(24, '250714626854914', 'work in customer', '34', 50, 4, '2025-08-01', '14:40:29', 'usmanabubakarelder128@gmail.com', 'paid'),
+(25, '250714780190184', 'work in customer', '7', 50, 6, '2025-08-01', '15:14:25', 'usmanabubakarelder128@gmail.com', 'paid'),
+(27, '250801788762193', 'work in customer', '7', 3000, 1, '2025-08-01', '14:33:49', 'usmanabubakarelder128@gmail.com', 'paid'),
+(28, '250801848130696', 'work in customer', '7', 50, 2, '2025-08-01', '18:39:31', 'usmanabubakarelder128@gmail.com', 'paid'),
+(29, '250801842078238', 'work in customer', '36', 1000, 1, '2025-08-01', '18:43:53', 'usmanabubakarelder128@gmail.com', 'paid'),
+(30, '250801733532549', 'work in customer', '7', 50, 2, '2025-08-01', '19:41:43', 'usmanabubakarelder128@gmail.com', 'paid'),
+(31, '250802784342573', 'work in customer', '7', 400, 8, '2025-08-02', '12:10:09', 'usmanabubakarelder128@gmail.com', 'paid'),
+(32, '250802204497876', 'RAHAMA', '38', 1500, 1, '2025-08-02', '16:56:05', 'usmanabubakarelder128@gmail.com', 'paid'),
+(33, '250803230380780', 'work in customer', '7', 100, 102, '2025-08-03', '11:16:56', 'usmanabubakarelder128@gmail.com', 'paid'),
+(34, '250803550664708', 'work in customer', '7', 100, 2, '2025-08-03', '13:39:08', 'usmanabubakarelder128@gmail.com', 'paid'),
+(35, '250803773789351', 'work in customer', '36', 1000, 1, '2025-08-03', '15:05:12', 'usmanabubakarelder128@gmail.com', 'paid'),
+(36, '250803551728451', 'work in customer', '7', 200, 1, '2025-08-03', '15:51:02', 'usmanabubakarelder128@gmail.com', 'paid'),
+(37, '250803482060404', 'work in customer', '7', 50, 10, '2025-08-03', '17:18:06', 'usmanabubakarelder128@gmail.com', 'paid'),
+(38, '250803482060404', 'work in customer', '7', 1500, 1, '2025-08-03', '17:18:18', 'usmanabubakarelder128@gmail.com', 'paid'),
+(39, '250803284184558', 'work in customer', '7', 1000, 1, '2025-08-03', '17:18:45', 'usmanabubakarelder128@gmail.com', 'paid'),
+(40, '250803558467267', 'work in customer', '38', 500, 1, '2025-08-03', '20:47:05', 'usmanabubakarelder128@gmail.com', 'paid'),
+(41, '250804883349069', 'work in customer', '7', 50, 4, '2025-08-04', '12:38:15', 'usmanabubakarelder128@gmail.com', 'paid'),
+(42, '250804650771676', 'work in customer', '38', 800, 1, '2025-08-04', '15:26:58', 'usmanabubakarelder128@gmail.com', 'paid'),
+(43, '250804650771676', 'work in customer', '7', 50, 12, '2025-08-04', '15:27:34', 'usmanabubakarelder128@gmail.com', 'paid'),
+(44, '250804534784146', 'Abba Dan-sara', '36', 1500, 1, '2025-08-04', '18:39:40', 'usmanabubakarelder128@gmail.com', 'paid'),
+(45, '250804629981607', 'work in customer', '7', 1, 50, '2025-08-04', '16:29:18', 'usmanabubakarelder128@gmail.com', 'paid'),
+(46, '250804348381357', 'work in customer', '7', 50, 6, '2025-08-04', '16:37:30', 'usmanabubakarelder128@gmail.com', 'paid'),
+(47, '250804408006880', 'work in customer', '38', 500, 1, '2025-08-04', '16:31:38', 'usmanabubakarelder128@gmail.com', 'paid'),
+(48, '250805924359262', 'work in customer', '36', 1000, 1, '2025-08-05', '11:01:35', 'usmanabubakarelder128@gmail.com', 'paid'),
+(49, '250805117797631', 'work in customer', '7', 50, 1, '2025-08-05', '12:06:07', 'usmanabubakarelder128@gmail.com', 'paid'),
+(50, '250805117797631', 'work in customer', '7', 100, 1, '2025-08-05', '12:10:45', 'usmanabubakarelder128@gmail.com', 'paid'),
+(51, '250805205200939', 'work in customer', '7', 500, 2, '2025-08-05', '14:20:11', 'usmanabubakarelder128@gmail.com', 'paid'),
+(52, '250805692277592', 'work in customer', '7', 50, 2, '2025-08-05', '14:34:01', 'usmanabubakarelder128@gmail.com', 'paid'),
+(53, '250805218014976', 'musa', '7', 0, 3, '2025-08-05', '16:47:56', 'usmanabubakarelder128@gmail.com', 'paid'),
+(54, '250805975643282', 'Hauwa\'u', '38', 2000, 1, '2025-08-05', '17:17:18', 'usmanabubakarelder128@gmail.com', 'paid'),
+(55, '250805857740136', 'Dauda', '7', 100, 1, '2025-08-05', '17:35:16', 'usmanabubakarelder128@gmail.com', 'paid'),
+(56, '250805857740136', 'work in customer', '34', 50, 1, '2025-08-05', '17:35:55', 'usmanabubakarelder128@gmail.com', 'paid'),
+(57, '250805215478913', 'work in customer', '7', 50, 2, '2025-08-05', '17:36:30', 'usmanabubakarelder128@gmail.com', 'paid'),
+(58, '250805583768830', 'work in customer', '7', 100, 10, '2025-08-05', '18:30:01', 'usmanabubakarelder128@gmail.com', 'paid'),
+(59, '250805744819287', 'work in customer', '36', 1000, 1, '2025-08-05', '18:57:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(60, '250806272357582', 'work in customer', '36', 5000, 1, '2025-08-06', '15:03:17', 'hamxah4u@gmail.com', 'paid'),
+(62, '250806884234157', 'work in customer', '34', 3350, 1, '2025-08-06', '15:03:44', 'hamxah4u@gmail.com', 'paid'),
+(63, '250807538582427', 'work in customer', '34', 50, 2, '2025-08-07', '12:09:01', 'hamxah4u@gmail.com', 'paid'),
+(64, '250807358481759', 'Anas Ismail', '34', 50, 2, '2025-08-07', '17:45:17', 'hamxah4u@gmail.com', 'paid'),
+(65, '250807293825687', 'Malam Bashar', '34', 50, 4, '2025-08-07', '17:52:36', 'hamxah4u@gmail.com', 'paid'),
+(66, '250808791512475', 'work in customer', '36', 1000, 1, '2025-08-08', '00:47:19', 'usmanabubakarelder128@gmail.com', 'paid'),
+(67, '250808730148168', 'work in customer', '34', 1500, 1, '2025-08-08', '02:10:48', 'usmanabubakarelder128@gmail.com', 'paid'),
+(68, '250809506337741', 'Titi', '36', 1000, 1, '2025-08-08', '01:30:59', 'hamxah4u@gmail.com', 'paid'),
+(69, '250809506337741', 'Muazu', '36', 1000, 1, '2025-08-08', '01:31:12', 'hamxah4u@gmail.com', 'paid'),
+(70, '250809506337741', 'Amatullahi', '36', 2000, 1, '2025-08-08', '01:31:27', 'hamxah4u@gmail.com', 'paid'),
+(71, '250812426889258', 'work in customer', '34', 50, 6, '2025-08-12', '09:57:34', 'usmanabubakarelder128@gmail.com', 'paid'),
+(72, '250812341871100', 'work in customer', '34', 50, 1, '2025-08-12', '10:30:47', 'usmanabubakarelder128@gmail.com', 'paid'),
+(73, '250812180419248', 'Muhammadu', '36', 2000, 1, '2025-08-12', '10:53:38', 'usmanabubakarelder128@gmail.com', 'paid'),
+(75, '250812858228907', 'work in customer', '7', 100, 30, '2025-08-12', '09:37:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(76, '250813762198037', 'work in customer', '34', 50, 80, '2025-08-13', '18:25:40', 'usmanabubakarelder128@gmail.com', 'paid'),
+(77, '250813762198037', 'work in customer', '36', 1000, 1, '2025-08-13', '18:25:48', 'usmanabubakarelder128@gmail.com', 'paid'),
+(78, '250813229119750', 'work in customer', '7', 100, 1, '2025-08-13', '21:38:31', 'usmanabubakarelder128@gmail.com', 'paid'),
+(79, '250814705063760', 'work in customer', '38', 500, 1, '2025-08-14', '11:12:21', 'usmanabubakarelder128@gmail.com', 'paid'),
+(80, '250814595816013', 'work in customer', '34', 50, 6, '2025-08-14', '11:21:11', 'usmanabubakarelder128@gmail.com', 'paid'),
+(81, '250814805372910', 'Yabanya', '7', 100, 1, '2025-08-14', '11:46:16', 'usmanabubakarelder128@gmail.com', 'paid'),
+(82, '250814270071552', 'work in customer', '34', 40, 1, '2025-08-14', '12:45:30', 'usmanabubakarelder128@gmail.com', 'paid'),
+(83, '250814299651540', 'work in customer', '34', 10, 1, '2025-08-14', '12:50:48', 'usmanabubakarelder128@gmail.com', 'paid'),
+(84, '250815277186098', 'work in customer', '7', 100, 1, '2025-08-15', '12:11:48', 'usmanabubakarelder128@gmail.com', 'paid'),
+(85, '250815689939427', 'work in customer', '36', 200, 1, '2025-08-15', '15:29:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(86, '250816113699290', 'work in customer', '34', 50, 1, '2025-08-16', '10:03:21', 'usmanabubakarelder128@gmail.com', 'paid'),
+(87, '250816113699290', 'work in customer', '34', 50, 1, '2025-08-16', '10:03:21', 'usmanabubakarelder128@gmail.com', 'paid'),
+(88, '250816273061933', 'work in customer', '7', 100, 1, '2025-08-16', '10:57:51', 'usmanabubakarelder128@gmail.com', 'paid'),
+(89, '250816273061933', 'work in customer', '37', 400, 1, '2025-08-16', '10:58:24', 'usmanabubakarelder128@gmail.com', 'paid'),
+(90, '250816657853418', 'work in customer', '7', 100, 7, '2025-08-16', '11:16:34', 'usmanabubakarelder128@gmail.com', 'paid'),
+(91, '250817940747746', 'work in customer', '7', 100, 3, '2025-08-17', '11:09:04', 'usmanabubakarelder128@gmail.com', 'paid'),
+(92, '250817543641637', 'work in customer', '34', 50, 6, '2025-08-17', '11:44:49', 'usmanabubakarelder128@gmail.com', 'paid'),
+(93, '250817543641637', 'work in customer', '7', 50, 4, '2025-08-17', '11:51:47', 'usmanabubakarelder128@gmail.com', 'paid'),
+(94, '250818664249247', 'work in customer', '38', 2300, 1, '2025-08-18', '18:16:38', 'usmanabubakarelder128@gmail.com', 'paid'),
+(95, '250818664249247', 'work in customer', '7', 1000, 1, '2025-08-18', '18:16:57', 'usmanabubakarelder128@gmail.com', 'paid'),
+(96, '250818664249247', 'work in customer', '36', 4000, 2, '2025-08-18', '18:17:51', 'usmanabubakarelder128@gmail.com', 'paid'),
+(97, '250818664249247', 'work in customer', '36', 1500, 1, '2025-08-18', '18:18:13', 'usmanabubakarelder128@gmail.com', 'paid'),
+(98, '250818664249247', 'work in customer', '38', 80000, 1, '2025-08-18', '18:18:36', 'usmanabubakarelder128@gmail.com', 'paid'),
+(99, '250818581719727', 'work in customer', '7', 6000, 1, '2025-08-18', '19:20:31', 'usmanabubakarelder128@gmail.com', 'paid'),
+(100, '250818572537126', 'work in customer', '37', 2000, 1, '2025-08-18', '19:21:28', 'usmanabubakarelder128@gmail.com', 'paid'),
+(101, '250830824753563', 'work in customer', '7', 50, 2, '2025-08-30', '10:55:56', 'usmanabubakarelder128@gmail.com', 'paid'),
+(102, '250818833320713', 'work in customer', '7', 2550, 1, '2025-08-30', '21:59:55', 'usmanabubakarelder128@gmail.com', 'paid'),
+(103, '250818833320713', 'work in customer', '34', 50, 15, '2025-08-30', '22:00:29', 'usmanabubakarelder128@gmail.com', 'paid'),
+(104, '250818833320713', 'work in customer', '38', 700, 1, '2025-08-30', '22:00:50', 'usmanabubakarelder128@gmail.com', 'paid'),
+(105, '250830675290760', 'work in customer', '7', 150, 1, '2025-08-30', '19:19:49', 'usmanabubakarelder128@gmail.com', 'paid'),
+(106, '250901396296742', 'work in customer', '7', 50, 4, '2025-09-01', '21:28:28', 'usmanabubakarelder128@gmail.com', 'paid'),
+(107, '250901396296742', 'work in customer', '38', 300, 1, '2025-09-01', '21:28:45', 'usmanabubakarelder128@gmail.com', 'paid'),
+(108, '250901396296742', 'work in customer', '7', 100, 2, '2025-09-01', '21:28:53', 'usmanabubakarelder128@gmail.com', 'paid'),
+(109, '250902420233431', 'work in customer', '38', 300, 1, '2025-09-02', '04:15:18', 'usmanabubakarelder128@gmail.com', 'paid'),
+(110, '250902420233431', 'work in customer', '7', 100, 2, '2025-09-02', '04:15:29', 'usmanabubakarelder128@gmail.com', 'paid'),
+(111, '250902548305630', 'work in customer', '7', 3000, 1, '2025-09-02', '04:31:16', 'usmanabubakarelder128@gmail.com', 'paid'),
+(112, '250902548305630', 'work in customer', '37', 2000, 1, '2025-09-02', '04:31:26', 'usmanabubakarelder128@gmail.com', 'paid'),
+(113, '250903411054686', 'work in customer', '34', 50, 6, '2025-09-03', '22:35:57', 'hamxah4u@gmail.com', 'paid'),
+(114, '250904939545867', 'work in customer', '34', 50, 2, '2025-09-03', '23:35:18', 'hamxah4u@gmail.com', 'paid'),
+(115, '250904685577204', 'work in customer', '7', 150, 1, '2025-09-03', '00:13:46', 'hamxah4u@gmail.com', 'paid'),
+(116, '250904845637615', 'work in customer', '7', 50, 3, '2025-09-04', '12:51:25', 'hamxah4u@gmail.com', 'paid'),
+(117, '250904887687399', 'work in customer', '38', 1600, 1, '2025-09-04', '12:53:44', 'hamxah4u@gmail.com', 'paid'),
+(118, '250904289274504', 'work in customer', '36', 4000, 2, '2025-09-03', '12:54:19', 'hamxah4u@gmail.com', 'paid'),
+(119, '250904398413462', 'work in customer', '34', 70, 8, '2025-09-04', '06:15:04', 'hamxah4u@gmail.com', 'paid'),
+(120, '250904276975699', 'work in customer', '34', 70, 3, '2025-09-04', '10:17:57', 'hamxah4u@gmail.com', 'paid'),
+(121, '250905457798199', 'work in customer', '7', 100, 1, '2025-09-05', '11:24:19', 'usmanabubakarelder128@gmail.com', 'paid'),
+(122, '250905457798199', 'work in customer', '34', 50, 2, '2025-09-05', '11:24:29', 'usmanabubakarelder128@gmail.com', 'paid'),
+(123, '250905245294079', 'work in customer', '7', 100, 4, '2025-09-05', '14:27:39', 'usmanabubakarelder128@gmail.com', 'paid'),
+(124, '250905245294079', 'work in customer', '37', 100, 1, '2025-09-05', '14:27:48', 'usmanabubakarelder128@gmail.com', 'paid'),
+(125, '250905397371129', 'work in customer', '7', 100, 2, '2025-09-05', '18:13:59', 'usmanabubakarelder128@gmail.com', 'paid'),
+(126, '250905397371129', 'work in customer', '37', 100, 2, '2025-09-05', '18:14:28', 'usmanabubakarelder128@gmail.com', 'paid'),
+(127, '250907107492391', 'work in customer', '7', 5500, 1, '2025-09-07', '13:32:02', 'usmanabubakarelder128@gmail.com', 'paid'),
+(128, '250907107492391', 'work in customer', '37', 1500, 1, '2025-09-07', '13:32:14', 'usmanabubakarelder128@gmail.com', 'paid'),
+(129, '250907107492391', 'work in customer', '7', 450, 1, '2025-09-07', '13:32:32', 'usmanabubakarelder128@gmail.com', 'paid'),
+(130, '250907107492391', 'work in customer', '38', 350, 1, '2025-09-07', '13:32:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(131, '250907177839161', 'work in customer', '34', 50, 14, '2025-09-07', '14:39:22', 'usmanabubakarelder128@gmail.com', 'paid'),
+(132, '250907177839161', 'work in customer', '7', 1300, 1, '2025-09-07', '15:12:55', 'usmanabubakarelder128@gmail.com', 'paid'),
+(133, '250907900769266', 'work in customer', '7', 1000, 1, '2025-09-07', '16:06:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(134, '250907480065431', 'work in customer', '34', 500, 1, '2025-09-07', '16:13:34', 'usmanabubakarelder128@gmail.com', 'paid'),
+(135, '250908257424867', 'work in customer', '7', 50, 9, '2025-09-08', '09:49:19', 'usmanabubakarelder128@gmail.com', 'paid'),
+(136, '250908763405493', 'work in customer', '7', 50, 1, '2025-09-08', '11:38:28', 'usmanabubakarelder128@gmail.com', 'paid'),
+(137, '250908450206654', 'Yabanya', '7', 150, 1, '2025-09-08', '13:09:08', 'hamxah4u@gmail.com', 'paid'),
+(138, '250908450206654', 'work in customer', '36', 1000, 1, '2025-09-08', '13:09:25', 'hamxah4u@gmail.com', 'paid'),
+(139, '250908204963308', 'work in customer', '34', 70, 3, '2025-09-08', '13:10:01', 'hamxah4u@gmail.com', 'paid'),
+(140, '250908204963308', 'work in customer', '7', 50, 4, '2025-09-08', '13:10:18', 'hamxah4u@gmail.com', 'paid'),
+(141, '250908278438623', 'work in customer', '38', 490, 1, '2025-09-08', '13:29:17', 'hamxah4u@gmail.com', 'paid'),
+(142, '250909201917081', 'work in customer', '34', 50, 3, '2025-09-09', '15:23:28', 'usmanabubakarelder128@gmail.com', 'paid'),
+(143, '250909201917081', 'work in customer', '34', 100, 1, '2025-09-09', '15:23:42', 'usmanabubakarelder128@gmail.com', 'paid'),
+(144, '250909131509622', 'work in customer', '7', 3500, 1, '2025-09-09', '16:44:22', 'usmanabubakarelder128@gmail.com', 'paid'),
+(145, '250909131509622', 'work in customer', '37', 500, 1, '2025-09-09', '16:44:32', 'usmanabubakarelder128@gmail.com', 'paid'),
+(146, '250909321216105', 'work in customer', '36', 15000, 1, '2025-09-09', '16:48:12', 'usmanabubakarelder128@gmail.com', 'paid'),
+(147, '250909321216105', 'work in customer', '38', 1500, 1, '2025-09-09', '16:48:32', 'usmanabubakarelder128@gmail.com', 'paid'),
+(148, '250909321216105', 'work in customer', '38', 1500, 1, '2025-09-09', '16:48:44', 'usmanabubakarelder128@gmail.com', 'paid'),
+(149, '250909321216105', 'work in customer', '36', 5000, 1, '2025-09-09', '16:49:06', 'usmanabubakarelder128@gmail.com', 'paid'),
+(150, '250909121710635', 'work in customer', '38', 490, 1, '2025-09-09', '16:50:04', 'usmanabubakarelder128@gmail.com', 'paid'),
+(151, '250911379402667', 'work in customer', '7', 2400, 1, '2025-09-11', '20:41:35', 'usmanabubakarelder128@gmail.com', 'paid'),
+(152, '250911379402667', 'work in customer', '37', 400, 1, '2025-09-11', '20:42:03', 'usmanabubakarelder128@gmail.com', 'paid'),
+(153, '250911379402667', 'work in customer', '7', 50, 2, '2025-09-11', '21:44:24', 'usmanabubakarelder128@gmail.com', 'paid'),
+(154, '250912366167582', 'work in customer', '7', 100, 2, '2025-09-12', '10:05:50', 'usmanabubakarelder128@gmail.com', 'paid'),
+(155, '250912462669572', 'work in customer', '34', 250, 1, '2025-09-12', '12:15:49', 'usmanabubakarelder128@gmail.com', 'paid'),
+(156, '250912920190679', 'work in customer', '7', 100, 2, '2025-09-12', '12:40:10', 'usmanabubakarelder128@gmail.com', 'paid'),
+(157, '250912920190679', 'work in customer', '37', 100, 1, '2025-09-12', '12:40:17', 'usmanabubakarelder128@gmail.com', 'paid'),
+(158, '250912146996245', 'work in customer', '7', 100, 1, '2025-09-12', '12:40:44', 'usmanabubakarelder128@gmail.com', 'paid'),
+(159, '250912883090170', 'work in customer', '7', 50, 8, '2025-09-12', '16:52:04', 'usmanabubakarelder128@gmail.com', 'paid'),
+(160, '250912883090170', 'work in customer', '7', 150, 2, '2025-09-12', '16:52:54', 'usmanabubakarelder128@gmail.com', 'paid'),
+(161, '250913199633564', 'Coach Yahaya', '7', 50, 4, '2025-09-13', '11:06:15', 'hamxah4u@gmail.com', 'paid'),
+(162, '250913802745714', 'work in customer', '7', 200, 1, '2025-09-13', '21:57:23', 'usmanabubakarelder128@gmail.com', 'paid'),
+(163, '250913802745714', 'work in customer', '36', 2000, 1, '2025-09-13', '21:57:36', 'usmanabubakarelder128@gmail.com', 'paid'),
+(164, '250914579061594', 'work in customer', '34', 50, 5, '2025-09-14', '12:39:26', 'usmanabubakarelder128@gmail.com', 'paid'),
+(165, '250914579061594', 'Sani', '34', 50, 2, '2025-09-14', '12:39:49', 'usmanabubakarelder128@gmail.com', 'paid'),
+(166, '250914315061456', 'work in customer', '7', 50, 4, '2025-09-14', '21:36:28', 'usmanabubakarelder128@gmail.com', 'paid'),
+(167, '250915548480822', 'work in customer', '7', 50, 3, '2025-09-14', '00:29:38', 'usmanabubakarelder128@gmail.com', 'paid'),
+(168, '250915548480822', 'work in customer', '7', 50, 1, '2025-09-14', '00:36:53', 'usmanabubakarelder128@gmail.com', 'paid'),
+(169, '250914412530539', 'work in customer', '7', 1200, 1, '2025-09-14', '04:11:35', 'usmanabubakarelder128@gmail.com', 'paid'),
+(170, '250914412530539', 'work in customer', '37', 300, 1, '2025-09-14', '04:11:49', 'usmanabubakarelder128@gmail.com', 'paid'),
+(171, '250915306079676', 'work in customer', '7', 100, 2, '2025-09-15', '16:14:47', 'usmanabubakarelder128@gmail.com', 'paid'),
+(172, '250915306079676', 'work in customer', '7', 100, 2, '2025-09-15', '16:16:25', 'usmanabubakarelder128@gmail.com', 'paid'),
+(173, '250915306079676', 'work in customer', '38', 4000, 1, '2025-09-15', '16:18:55', 'usmanabubakarelder128@gmail.com', 'paid'),
+(174, '250918451276152', 'work in customer', '7', 500, 1, '2025-09-18', '10:12:43', 'usmanabubakarelder128@gmail.com', 'paid'),
+(175, '250918451276152', 'work in customer', '37', 500, 1, '2025-09-18', '10:13:10', 'usmanabubakarelder128@gmail.com', 'paid'),
+(176, '250918451276152', 'work in customer', '38', 2000, 1, '2025-09-18', '10:13:22', 'usmanabubakarelder128@gmail.com', 'paid'),
+(177, '250918451276152', 'work in customer', '7', 100, 1, '2025-09-18', '10:13:37', 'usmanabubakarelder128@gmail.com', 'paid'),
+(178, '250918451276152', 'work in customer', '7', 500, 1, '2025-09-18', '10:13:50', 'usmanabubakarelder128@gmail.com', 'paid'),
+(179, '250918451276152', 'work in customer', '38', 1000, 1, '2025-09-18', '10:14:02', 'usmanabubakarelder128@gmail.com', 'paid'),
+(180, '250918451276152', 'work in customer', '36', 500, 1, '2025-09-18', '10:14:14', 'usmanabubakarelder128@gmail.com', 'paid'),
+(181, '250918451276152', 'work in customer', '38', 300, 1, '2025-09-18', '10:14:55', 'usmanabubakarelder128@gmail.com', 'paid'),
+(182, '250918451276152', 'work in customer', '7', 50, 14, '2025-09-18', '10:15:23', 'usmanabubakarelder128@gmail.com', 'paid'),
+(183, '250918451276152', 'work in customer', '7', 3000, 1, '2025-09-18', '10:19:18', 'usmanabubakarelder128@gmail.com', 'paid'),
+(184, '250918451276152', 'work in customer', '38', 500, 1, '2025-09-18', '10:20:16', 'usmanabubakarelder128@gmail.com', 'paid'),
+(185, '250918451276152', 'work in customer', '7', 1800, 1, '2025-09-18', '10:20:43', 'usmanabubakarelder128@gmail.com', 'paid'),
+(186, '250918451276152', 'work in customer', '37', 2000, 1, '2025-09-18', '10:21:18', 'usmanabubakarelder128@gmail.com', 'paid'),
+(187, '250918451276152', 'work in customer', '38', 1000, 1, '2025-09-18', '10:21:28', 'usmanabubakarelder128@gmail.com', 'paid'),
+(188, '250918451276152', 'work in customer', '7', 6000, 1, '2025-09-18', '10:21:46', 'usmanabubakarelder128@gmail.com', 'paid'),
+(189, '250918451276152', 'work in customer', '37', 2000, 1, '2025-09-18', '10:22:05', 'usmanabubakarelder128@gmail.com', 'paid'),
+(190, '250918451276152', 'work in customer', '38', 5000, 1, '2025-09-18', '10:24:10', 'usmanabubakarelder128@gmail.com', 'paid'),
+(191, '250918451276152', 'work in customer', '38', 800, 1, '2025-09-18', '10:24:46', 'usmanabubakarelder128@gmail.com', 'paid'),
+(192, '250918451276152', 'work in customer', '7', 1200, 1, '2025-09-18', '10:24:57', 'usmanabubakarelder128@gmail.com', 'paid'),
+(193, '250918451276152', 'work in customer', '7', 300, 1, '2025-09-18', '10:25:12', 'usmanabubakarelder128@gmail.com', 'paid'),
+(194, '250918149287607', 'work in customer', '7', 200, 1, '2025-09-18', '10:26:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(195, '250918149287607', 'work in customer', '38', 300, 1, '2025-09-18', '10:26:54', 'usmanabubakarelder128@gmail.com', 'paid'),
+(196, '250918149287607', 'work in customer', '38', 200, 1, '2025-09-18', '10:27:07', 'usmanabubakarelder128@gmail.com', 'paid'),
+(197, '250918149287607', 'work in customer', '7', 200, 1, '2025-09-18', '10:27:22', 'usmanabubakarelder128@gmail.com', 'paid'),
+(198, '250918149287607', 'work in customer', '34', 1000, 1, '2025-09-18', '10:27:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(199, '250918149287607', 'work in customer', '38', 3000, 1, '2025-09-18', '10:28:39', 'usmanabubakarelder128@gmail.com', 'paid'),
+(200, '250918149287607', 'work in customer', '38', 1300, 1, '2025-09-18', '10:28:49', 'usmanabubakarelder128@gmail.com', 'paid'),
+(201, '250918149287607', 'work in customer', '36', 1500, 1, '2025-09-18', '10:29:01', 'usmanabubakarelder128@gmail.com', 'paid'),
+(202, '250918149287607', 'work in customer', '36', 5000, 1, '2025-09-18', '10:31:00', 'usmanabubakarelder128@gmail.com', 'paid'),
+(203, '250920643316799', 'work in customer', '7', 200, 1, '2025-09-20', '10:32:13', 'usmanabubakarelder128@gmail.com', 'paid'),
+(204, '250920643316799', 'work in customer', '34', 70, 1, '2025-09-20', '10:32:41', 'usmanabubakarelder128@gmail.com', 'paid'),
+(205, '250920643316799', 'work in customer', '7', 930, 1, '2025-09-20', '10:32:54', 'usmanabubakarelder128@gmail.com', 'paid'),
+(206, '250920627389297', 'work in customer', '38', 1050, 1, '2025-09-20', '12:24:50', 'usmanabubakarelder128@gmail.com', 'paid'),
+(207, '250913413974202', 'work in customer', '37', 200, 1, '2025-09-13', '03:53:36', 'usmanabubakarelder128@gmail.com', 'paid'),
+(208, '250913413974202', 'work in customer', '7', 550, 1, '2025-09-13', '03:53:48', 'usmanabubakarelder128@gmail.com', 'paid'),
+(209, '250913413974202', 'work in customer', '7', 50, 2, '2025-09-13', '03:54:10', 'usmanabubakarelder128@gmail.com', 'paid'),
+(210, '250921397902491', 'work in customer', '7', 50, 3, '2025-09-21', '16:41:08', 'hamxah4u@gmail.com', 'paid'),
+(211, '250921397902491', 'work in customer', '7', 50, 3, '2025-09-21', '16:41:08', 'hamxah4u@gmail.com', 'paid'),
+(212, '250924295610686', 'work in customer', '34', 50, 20, '2025-09-24', '11:35:21', 'hamxah4u@gmail.com', 'paid'),
+(213, '250924295610686', 'work in customer', '36', 200, 1, '2025-09-24', '11:35:35', 'hamxah4u@gmail.com', 'paid'),
+(214, '250924485152407', 'work in customer', '7', 300, 1, '2025-09-24', '15:38:47', 'hamxah4u@gmail.com', 'paid'),
+(215, '250924485152407', 'work in customer', '7', 300, 1, '2025-09-24', '15:38:47', 'hamxah4u@gmail.com', 'paid'),
+(216, '250924702779235', 'work in customer', '7', 150, 25, '2025-09-24', '18:07:46', 'usmanabubakarelder128@gmail.com', 'paid'),
+(217, '250924942645924', 'work in customer', '37', 50, 25, '2025-09-24', '18:08:15', 'usmanabubakarelder128@gmail.com', 'paid'),
+(218, '250924916766999', 'work in customer', '34', 100, 1, '2025-09-24', '18:08:43', 'usmanabubakarelder128@gmail.com', 'paid'),
+(219, '250924916766999', 'work in customer', '38', 300, 1, '2025-09-24', '18:08:54', 'usmanabubakarelder128@gmail.com', 'paid'),
+(220, '250922725709978', 'work in customer', '7', 6000, 1, '2025-09-22', '18:46:31', 'hamxah4u@gmail.com', 'paid'),
+(221, '250922213649649', 'work in customer', '37', 2000, 1, '2025-09-22', '18:47:06', 'hamxah4u@gmail.com', 'paid'),
+(222, '250922213649649', 'work in customer', '38', 9800, 1, '2025-09-22', '18:47:25', 'hamxah4u@gmail.com', 'paid'),
+(223, '250922213649649', 'work in customer', '38', 9800, 1, '2025-09-22', '18:47:25', 'hamxah4u@gmail.com', 'paid'),
+(224, '250922213649649', 'work in customer', '38', 5170, 2, '2025-09-22', '18:47:47', 'hamxah4u@gmail.com', 'paid'),
+(225, '250922213649649', 'work in customer', '36', 700, 1, '2025-09-22', '18:48:45', 'hamxah4u@gmail.com', 'paid'),
+(226, '250924285871897', 'work in customer', '7', 400, 1, '2025-09-24', '20:01:57', 'hamxah4u@gmail.com', 'paid'),
+(227, '250924624054150', 'CAC', '36', 5170, 1, '2025-09-24', '20:03:00', 'hamxah4u@gmail.com', 'paid'),
+(228, '250924581067740', 'work in customer', '7', 150, 15, '2025-09-24', '21:30:08', 'hamxah4u@gmail.com', 'paid'),
+(229, '250924581067740', 'work in customer', '37', 50, 15, '2025-09-24', '21:30:16', 'hamxah4u@gmail.com', 'paid'),
+(230, '250925596075697', 'work in customer', '7', 100, 3, '2025-09-25', '12:39:15', 'usmanabubakarelder128@gmail.com', 'paid'),
+(231, '250925596075697', 'work in customer', '37', 200, 1, '2025-09-25', '12:39:29', 'usmanabubakarelder128@gmail.com', 'paid'),
+(232, '250925158533238', 'work in customer', '7', 400, 1, '2025-09-25', '14:33:34', 'usmanabubakarelder128@gmail.com', 'paid'),
+(233, '250925158533238', 'work in customer', '7', 400, 1, '2025-09-25', '14:33:34', 'usmanabubakarelder128@gmail.com', 'paid'),
+(234, '250925556610464', 'work in customer', '7', 50, 3, '2025-09-25', '18:58:07', 'hamxah4u@gmail.com', 'paid'),
+(235, '250925177969916', 'work in customer', '36', 650, 1, '2025-09-25', '19:28:20', 'hamxah4u@gmail.com', 'paid'),
+(236, '250925604895319', 'work in customer', '38', 1000, 1, '2025-09-25', '19:32:22', 'hamxah4u@gmail.com', 'paid'),
+(237, '250925187370288', 'work in customer', '7', 600, 1, '2025-09-25', '20:51:44', 'hamxah4u@gmail.com', 'paid'),
+(238, '250925187370288', 'work in customer', '37', 200, 1, '2025-09-25', '20:51:53', 'hamxah4u@gmail.com', 'paid'),
+(239, '250925187370288', 'work in customer', '7', 400, 1, '2025-09-25', '20:52:15', 'hamxah4u@gmail.com', 'paid'),
+(240, '250925187370288', 'work in customer', '37', 100, 1, '2025-09-25', '20:52:23', 'hamxah4u@gmail.com', 'paid'),
+(241, '250925233393053', 'work in customer', '7', 1000, 1, '2025-09-25', '21:14:24', 'hamxah4u@gmail.com', 'paid'),
+(242, '250926316294592', 'work in customer', '7', 100, 3, '2025-09-25', '09:27:58', 'hamxah4u@gmail.com', 'paid'),
+(244, '250926187827288', 'work in customer', '7', 4000, 1, '2025-09-26', '17:34:42', 'usmanabubakarelder128@gmail.com', 'paid'),
+(245, '250926187827288', 'work in customer', '37', 1000, 1, '2025-09-26', '17:34:56', 'usmanabubakarelder128@gmail.com', 'paid'),
+(246, '250926384931794', 'work in customer', '7', 50, 1, '2025-09-26', '19:12:58', 'usmanabubakarelder128@gmail.com', 'paid'),
+(247, '250926384931794', 'work in customer', '7', 250, 1, '2025-09-26', '19:13:24', 'usmanabubakarelder128@gmail.com', 'paid'),
+(248, '250926384931794', 'work in customer', '37', 50, 1, '2025-09-26', '19:13:34', 'usmanabubakarelder128@gmail.com', 'paid'),
+(249, '250926384931794', 'work in customer', '7', 1200, 1, '2025-09-26', '19:13:51', 'usmanabubakarelder128@gmail.com', 'paid'),
+(250, '250926384931794', 'work in customer', '37', 300, 1, '2025-09-26', '19:15:01', 'usmanabubakarelder128@gmail.com', 'paid'),
+(251, '250927763277178', 'work in customer', '36', 650, 2, '2025-09-27', '12:53:04', 'hamxah4u@gmail.com', 'paid'),
+(252, '250927780797532', 'work in customer', '36', 2000, 1, '2025-09-27', '15:35:18', 'hamxah4u@gmail.com', 'paid'),
+(253, '250927708150251', 'work in customer', '7', 700, 1, '2025-09-27', '15:40:30', 'hamxah4u@gmail.com', 'paid'),
+(254, '250927708150251', 'work in customer', '37', 300, 1, '2025-09-27', '15:40:44', 'hamxah4u@gmail.com', 'paid'),
+(255, '250927402989187', 'work in customer', '7', 500, 1, '2025-09-27', '18:57:12', 'hamxah4u@gmail.com', 'paid'),
+(256, '250927380734609', 'm sports', '34', 50, 2, '2025-09-27', '19:53:44', 'usmanabubakarelder128@gmail.com', 'paid'),
+(257, '250927708815530', 'work in customer', '7', 100, 5, '2025-09-27', '19:54:22', 'usmanabubakarelder128@gmail.com', 'paid'),
+(258, '250929739927203', 'jjjj', '36', 600, 1, '2025-09-29', '10:13:23', 'hamxah4u@gmail.com', 'paid');
 
 -- --------------------------------------------------------
 
@@ -178,60 +476,6 @@ CREATE TABLE `transaction_tbl` (
   `profit` float GENERATED ALWAYS AS (coalesce(`Amount`,0) + coalesce(`Credit`,0) - coalesce(`pprice_amount`,0)) STORED
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
---
--- Dumping data for table `transaction_tbl`
---
-
-INSERT INTO `transaction_tbl` (`TID`, `tCode`, `tDepartment`, `Product`, `Price`, `qty`, `Amount`, `Credit`, `Customer`, `TransacDate`, `TransacTime`, `TrasacBy`, `Status`, `nhisno`, `cash`, `transfer`, `pos`, `crypto`, `CID`, `narration`, `creditstatus`, `pprice`) VALUES
-(1544, '250403590419005', 7, 89, 2500, 2, 0, 5000, 'Hamza Ibrahim Danasabe', '2025-04-03', '17:06:40', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1546, '250403590419005', 7, 90, 6500, 3, 0, 19500, 'Hamza Ibrahim Danasabe', '2025-04-03', '17:10:20', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 5000),
-(1547, '250403455616688', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '20:38:02', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1548, '250403795767112', 7, 89, 2500, 2, 0, 5000, 'Hamza Ibrahim Danasabe', '2025-04-03', '20:40:22', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1550, '250403770790855', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '20:44:33', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1551, '250403253101244', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '20:46:16', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1552, '250403352160441', 7, 89, 2500, 3, 0, 7500, 'Hamza Ibrahim Danasabe', '2025-04-03', '20:49:29', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1553, '250403124551788', 7, 89, 2500, 2, 0, 5000, 'Hamza Ibrahim Danasabe', '2025-04-03', '20:51:23', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1554, '250403128279098', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '20:53:18', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1555, '250403289221377', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '21:11:02', 'hamxah4u@gmail.com', 'Not-Paid', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1556, '250403317932738', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '21:11:54', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1557, '250403491267530', 7, 89, 2500, 2, 0, 5000, 'Hamza Ibrahim Danasabe', '2025-04-03', '21:12:19', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1558, '250404860004370', 7, 89, 2500, 2, 0, 5000, 'Hamza Ibrahim Danasabe', '2025-04-03', '23:25:13', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1559, '250404716593559', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '23:26:28', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1560, '250404758880383', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-03', '23:41:18', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1561, '250404359320611', 7, 89, 2500, 4, 0, 10000, 'Hamza Ibrahim Danasabe', '2025-04-03', '23:43:24', 'hamxah4u@gmail.com', 'Credit', '8037856962', NULL, NULL, NULL, NULL, 35, NULL, NULL, 2000),
-(1562, '250404397314036', 31, 91, 1000, 2, 0, 2000, 'Hamza Ibrahim Danasabe', '2025-04-04', '00:07:33', 'hamxah4u@gmail.com', 'Not-Paid', '80378569629', NULL, NULL, NULL, NULL, 36, NULL, NULL, 750),
-(1565, '250404925965476', 7, 89, 2500, 1, 0, 2500, 'Hamza Ibrahim Danasabe', '2025-04-04', '00:13:27', 'hamxah4u@gmail.com', 'Credit', '80378569629', NULL, NULL, NULL, NULL, 36, NULL, NULL, 2000),
-(1566, '250404204230567', 31, 91, 1000, 1, 0, 1000, 'Hamza Ibrahim Danasabe', '2025-04-04', '00:15:43', 'hamxah4u@gmail.com', 'Credit', '80378569629', NULL, NULL, NULL, NULL, 36, NULL, NULL, 750),
-(1567, '250404885438887', 7, 89, 2500, 2, 0, 5000, 'Musa Sani', '2025-04-04', '00:17:16', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1568, '250404885438887', 7, 90, 6500, 4, 0, 26000, 'Musa Sani', '2025-04-04', '00:17:32', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 5000),
-(1569, '250404885438887', 31, 91, 1000, 5, 0, 5000, 'Musa Sani', '2025-04-04', '00:17:45', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 750),
-(1570, '250404160641923', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-04', '00:22:40', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1571, '250404763239315', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-04', '11:13:45', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1572, '250405907516123', 7, 93, 90, 6, 540, NULL, 'Musa Abdullahi', '2025-04-05', '17:40:06', 'hamxah4u@gmail.com', 'Paid', '0', '540', '', '', NULL, NULL, NULL, NULL, 77),
-(1573, '250406445829164', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-05', '23:56:02', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1574, '250406836720711', 7, 89, 2500, 2, 0, 5000, 'Musa Sani', '2025-04-06', '00:03:11', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1575, '250406836720711', 7, 90, 6500, 3, 0, 19500, 'Musa Sani', '2025-04-06', '00:03:22', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 5000),
-(1576, '250406836720711', 31, 91, 1000, 1, 0, 1000, 'Musa Sani', '2025-04-06', '00:03:34', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 750),
-(1577, '250406541961494', 7, 89, 2500, 2, 0, 5000, 'Musa Sani', '2025-04-06', '00:14:47', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1578, '250406541961494', 7, 90, 6500, 4, 0, 26000, 'Musa Sani', '2025-04-06', '00:15:15', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 5000),
-(1579, '250406541961494', 31, 91, 1000, 1, 0, 1000, 'Musa Sani', '2025-04-06', '00:15:29', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 750),
-(1580, '250406135939243', 31, 91, 1000, 1, 0, 1000, 'Musa Sani', '2025-04-06', '00:18:23', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 750),
-(1581, '250406135939243', 7, 89, 2500, 2, 0, 5000, 'Musa Sani', '2025-04-06', '00:18:32', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1582, '250406135939243', 7, 90, 6500, 2, 0, 13000, 'Musa Sani', '2025-04-06', '00:18:45', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 5000),
-(1583, '250406366357678', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-06', '00:21:12', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1584, '250406366357678', 7, 90, 6500, 3, 0, 19500, 'Musa Sani', '2025-04-06', '00:21:30', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 5000),
-(1585, '250406382737559', 7, 89, 2500, 4, 0, 10000, 'Musa Sani', '2025-04-06', '00:24:17', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1586, '250406239351251', 7, 89, 2500, 3, 0, 7500, 'Musa Sani', '2025-04-06', '00:27:02', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1587, '250406239351251', 7, 90, 6500, 6, 0, 39000, 'Musa Sani', '2025-04-06', '00:27:11', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 5000),
-(1588, '250406752899992', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-06', '00:34:56', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1589, '250406855725372', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-06', '00:42:08', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1590, '250406979001909', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-06', '00:44:39', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1591, '250406939690845', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-06', '00:57:50', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1592, '250406559130008', 31, 91, 1000, 2, 0, 2000, 'Musa Sani', '2025-04-06', '01:00:01', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 750),
-(1593, '250406339230274', 7, 89, 2500, 1, 0, 2500, 'Musa Sani', '2025-04-06', '09:56:58', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1594, '250406784513781', 7, 89, 2500, 2, 0, 5000, 'Musa Sani', '2025-04-06', '09:59:43', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000),
-(1595, '250406361548445', 7, 89, 2500, 4, 0, 10000, 'Musa Sani', '2025-04-06', '10:22:04', 'hamxah4u@gmail.com', 'Credit', '80378569622', NULL, NULL, NULL, NULL, 38, NULL, NULL, 2000);
-
 -- --------------------------------------------------------
 
 --
@@ -257,9 +501,7 @@ CREATE TABLE `users_tbl` (
 
 INSERT INTO `users_tbl` (`userID`, `Fullname`, `Email`, `UserPassword`, `Department`, `DateRegister`, `TimeRegister`, `Role`, `Status`, `Phone`) VALUES
 (11, 'Hamza Ibrahim Danasabe', 'hamxah4u@gmail.com', '$2y$10$rsAPBqxnifDbGLBhelhxwekKyJqdCP1uMTuYivZDjKVXKnpUyzYwm', 7, '0000-00-00', '00:00:00', 'Admin', 'Active', '08037856962'),
-(33, '‎Muhammad Shafa‎', 'muhammadushafa@gmail.com', '$2y$10$DkHQCo5IuEXSjp5Y26CNPu/iIOPYmoSwSUH.jta4g.DbiSc07okCi', 7, '0000-00-00', '00:00:00', 'Admin', 'Active', '08032987462'),
-(35, 'Muhammad Nafiu', 'nafiumohammedomar@gmail.com', '$2y$10$tAt20LIGyh.gvk1Zthwu1uIqR9IM9wLcW6m4bj.7x7Vv/mPqu2y5W', 7, '0000-00-00', '00:00:00', 'User', 'Active', '07066646961'),
-(36, 'Rukayya Hassan Yalwa', 'hamxah4u@gmail.co', '$2y$10$//xBp/gUbRKudSguMJ42XuoD088ETIoBLFfv4Xe.d4yLn2DlEqWsG', 7, '0000-00-00', '00:00:00', 'User', 'Active', '07048734630');
+(38, 'Usman Abubakar', 'usmanabubakarelder128@gmail.com', '$2y$10$yI3KUAwZ3Kx7my2W8eQmbeY.p.sSXHYtH3UXalGjULwVuAKxB6tDC', 7, '0000-00-00', '00:00:00', 'Admin', 'Active', '09034898360');
 
 --
 -- Indexes for dumped tables
@@ -299,11 +541,16 @@ ALTER TABLE `supply_tbl`
   ADD KEY `Department` (`Department`);
 
 --
+-- Indexes for table `tikvaah_transaction`
+--
+ALTER TABLE `tikvaah_transaction`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Indexes for table `transaction_tbl`
 --
 ALTER TABLE `transaction_tbl`
   ADD PRIMARY KEY (`TID`),
-  ADD KEY `Product` (`Product`),
   ADD KEY `transaction_tbl_ibfk_1` (`tDepartment`);
 
 --
@@ -321,19 +568,19 @@ ALTER TABLE `users_tbl`
 -- AUTO_INCREMENT for table `customers_tbl`
 --
 ALTER TABLE `customers_tbl`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=39;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=40;
 
 --
 -- AUTO_INCREMENT for table `department_tbl`
 --
 ALTER TABLE `department_tbl`
-  MODIFY `deptID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=32;
+  MODIFY `deptID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=41;
 
 --
 -- AUTO_INCREMENT for table `financecollect_tbl`
 --
 ALTER TABLE `financecollect_tbl`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=63;
 
 --
 -- AUTO_INCREMENT for table `product_tbl`
@@ -348,16 +595,22 @@ ALTER TABLE `supply_tbl`
   MODIFY `SupplyID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=95;
 
 --
+-- AUTO_INCREMENT for table `tikvaah_transaction`
+--
+ALTER TABLE `tikvaah_transaction`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=259;
+
+--
 -- AUTO_INCREMENT for table `transaction_tbl`
 --
 ALTER TABLE `transaction_tbl`
-  MODIFY `TID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1596;
+  MODIFY `TID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1622;
 
 --
 -- AUTO_INCREMENT for table `users_tbl`
 --
 ALTER TABLE `users_tbl`
-  MODIFY `userID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
+  MODIFY `userID` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=39;
 
 --
 -- Constraints for dumped tables
@@ -379,8 +632,7 @@ ALTER TABLE `supply_tbl`
 -- Constraints for table `transaction_tbl`
 --
 ALTER TABLE `transaction_tbl`
-  ADD CONSTRAINT `transaction_tbl_ibfk_1` FOREIGN KEY (`tDepartment`) REFERENCES `department_tbl` (`deptID`),
-  ADD CONSTRAINT `transaction_tbl_ibfk_2` FOREIGN KEY (`Product`) REFERENCES `supply_tbl` (`SupplyID`);
+  ADD CONSTRAINT `transaction_tbl_ibfk_1` FOREIGN KEY (`tDepartment`) REFERENCES `department_tbl` (`deptID`);
 
 --
 -- Constraints for table `users_tbl`
